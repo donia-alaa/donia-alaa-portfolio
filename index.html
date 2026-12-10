@@ -1989,6 +1989,8 @@ body{background:#f5efe2}
 .pf-format b{display:flex;gap:6px;align-items:baseline;justify-content:space-between}
 .pf-format.is-live b:after{content:"→";flex:none;margin-left:auto}
 .pf-nav a.pf-navlink{position:relative}
+.pf-nav a.pf-navlink::after{opacity:0}
+.pf-nav a.pf-navlink:hover::after,.pf-nav a.pf-navlink:focus-visible::after{opacity:1}
 @media(max-width:700px){
 .pf-hero2{padding:64px 0 10px}
 .pf-hero2 .h-cta{margin:26px 0 18px}
