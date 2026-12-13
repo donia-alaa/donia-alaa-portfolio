@@ -32,7 +32,7 @@
   --serif:'Instrument Serif',Georgia,serif;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 a{color:inherit}
@@ -51,7 +51,7 @@ p{margin:0 0 1em}
 
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;gap:28px;padding:16px max(20px,calc((100% - 1200px)/2));transition:background .35s,box-shadow .35s,padding .35s}
-.nav.scrolled{background:rgba(251,249,245,.82);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line);padding-top:10px;padding-bottom:10px}
+.nav.scrolled{background:rgba(251,249,245,.94);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line);padding-top:10px;padding-bottom:10px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:#fff;font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.02em}
 .brand-text{display:flex;flex-direction:column;line-height:1.15}
@@ -168,8 +168,8 @@ body.menu-open .burger span{background:#fff}
 .sub-title{font-size:28px;margin:80px 0 28px;color:var(--navy)}
 
 /* reveal */
-[data-reveal]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
-[data-reveal].in{opacity:1;transform:none}
+html [data-reveal]{opacity:0;translate:0 34px;transition:opacity .9s var(--ease),translate .9s var(--ease),transform .5s var(--ease),box-shadow .5s;transition-delay:var(--d,0ms)}
+html [data-reveal].in{opacity:1;translate:none}
 
 /* ugc */
 .ugc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -311,7 +311,7 @@ button.shot:hover::after{opacity:1;transform:none}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
 .facts div{padding:22px;border-radius:20px;background:var(--beige);display:flex;flex-direction:column;gap:6px}
 .facts b{font-family:var(--display);font-size:34px;color:var(--navy);line-height:1}
-.facts span{font-size:13.5px;color:var(--muted)}
+.facts div>span{font-size:13.5px;color:var(--muted)}
 .facts div:last-child b{font-size:24px}
 
 /* services */
@@ -420,7 +420,7 @@ button.shot:hover::after{opacity:1;transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  [data-reveal]{opacity:1;transform:none}
+  html [data-reveal]{opacity:1;translate:none}
   .hero-title .w>span{transform:none}
   .curve .line{stroke-dashoffset:0}.curve .area{opacity:1}.curve .nodes circle{transform:none}
 }
@@ -523,7 +523,7 @@ button.shot:hover::after{opacity:1;transform:none}
     <header class="sec-head" id="projects" data-reveal><p class="kicker"><span class="kdot"></span>Selected work</p><h2 class="sec-title">Client <em>Projects</em></h2><p class="sec-intro">Brands, clinics and founders I have planned, shot, designed and written for.</p></header>
     <div class="projs"><article class="proj" data-reveal>
 <header class="proj-head"><span class="proj-num">01</span><div class="proj-title"><p class="proj-sector">Candles · Product brand</p><h3>NUBET</h3></div><span class="proj-tag">Completed project</span></header>
-<p class="proj-desc">Feed designs and product reels for a premium handmade candle brand, from styling and shooting to the final edit.</p>
+<p class="proj-desc">Feed designs and product reels for a clay-candle brand, from styling and shooting to the final edit.</p>
 <div class="rail-wrap" data-reveal><div class="rail-head"><span class="rail-label">Feed designs</span><span class="rail-ctrl"><button type="button" class="rail-btn" data-dir="-1" aria-label="Scroll left">&larr;</button><button type="button" class="rail-btn" data-dir="1" aria-label="Scroll right">&rarr;</button></span></div><div class="rail" data-rail><button type="button" class="shot" data-lb aria-label="NUBET Christmas carousel, clay candles styled for the holiday drop, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-1.jpg" alt="NUBET Christmas carousel, clay candles styled for the holiday drop"></button><button type="button" class="shot" data-lb aria-label="NUBET collection, green and black clay, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-2.jpg" alt="NUBET collection, green and black clay"></button><button type="button" class="shot" data-lb aria-label="A black clay candle on green velvet, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-3.jpg" alt="A black clay candle on green velvet"></button><button type="button" class="shot" data-lb aria-label="A grey clay candle with red styling, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-4.jpg" alt="A grey clay candle with red styling"></button><button type="button" class="shot" data-lb aria-label="A cinnamon candle on red velvet, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-5.jpg" alt="A cinnamon candle on red velvet"></button><button type="button" class="shot" data-lb aria-label="A candle styled with red roses, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-6.jpg" alt="A candle styled with red roses"></button><button type="button" class="shot" data-lb aria-label="A cream candle on stone with dried roses, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-7.jpg" alt="A cream candle on stone with dried roses"></button><button type="button" class="shot" data-lb aria-label="A black candle with coconut and lavender, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-8.jpg" alt="A black candle with coconut and lavender"></button><button type="button" class="shot" data-lb aria-label="A cream candle with cotton and pampas grass, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-9.jpg" alt="A cream candle with cotton and pampas grass"></button><button type="button" class="shot" data-lb aria-label="A cinnamon candle with dried orange on red velvet, view larger"><img loading="lazy" decoding="async" src="images/nubet-post-10.jpg" alt="A cinnamon candle with dried orange on red velvet"></button></div></div><div class="rail-wrap" data-reveal><div class="rail-head"><span class="rail-label">Product reels</span></div><div class="clips"><figure class="clip"><video muted loop playsinline preload="none" poster="images/nubet-reel-a.jpg" data-src="videos/nubet-reel-a.mp4" aria-label="NUBET reel, clay candle held in hand"></video><button type="button" class="clip-sound" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button></figure><figure class="clip"><video muted loop playsinline preload="none" poster="images/nubet-reel-b.jpg" data-src="videos/nubet-reel-b.mp4" aria-label="NUBET reel, candle and gift box on a table"></video><button type="button" class="clip-sound" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button></figure><figure class="clip"><video muted loop playsinline preload="none" poster="images/nubet-reel-c.jpg" data-src="videos/nubet-reel-c.mp4" aria-label="NUBET reel, lit candle beside a book"></video><button type="button" class="clip-sound" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button></figure><figure class="clip"><video muted loop playsinline preload="none" poster="images/nubet-reel-d.jpg" data-src="videos/nubet-reel-d.mp4" aria-label="NUBET reel, unboxing the candle from its kraft box"></video><button type="button" class="clip-sound" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button></figure></div></div>
 </article><article class="proj" data-reveal>
 <header class="proj-head"><span class="proj-num">02</span><div class="proj-title"><p class="proj-sector">Florist · Gifting</p><h3>Halawa Flowers</h3></div><span class="proj-tag">Work + proposal</span></header>
@@ -619,7 +619,7 @@ button.shot:hover::after{opacity:1;transform:none}
       <p class="sign">Creative thinking. Strategic perspective. Content that connects.</p>
       </div>
       <div class="facts" data-reveal>
-        <div><b><span data-count="10">10</span></b><span>styled studio setups</span></div>
+        <div><b>~<span data-count="10">10</span></b><span>styled studio setups</span></div>
         <div><b><span data-count="8">8</span>+</b><span>industries covered</span></div>
         <div><b>Own studio</b><span>white cyclorama · Sheikh Zayed</span></div>
       </div>
@@ -722,7 +722,7 @@ button.shot:hover::after{opacity:1;transform:none}
   /* reveal on scroll */
   var rev = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window && !reduce){
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ var t = e.target; t.classList.add('in'); io.unobserve(t); setTimeout(function(){ t.style.removeProperty('--d'); }, 1400); } }); }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
     rev.forEach(function(el){ io.observe(el); });
   } else { rev.forEach(function(el){ el.classList.add('in'); }); }
 
