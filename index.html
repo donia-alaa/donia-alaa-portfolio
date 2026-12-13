@@ -13,11 +13,11 @@
 <meta property="og:image" content="https://donia-alaa-portfolio.vercel.app/og-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>:root{
   --ink:#0c0a0d; --ink-2:#17121a; --plum:#2a1530; --mauve:#b784a7; --mauve-d:#7d4b74; --lilac:#ead8e6;
   --lime:#c9f24b; --lime-d:#a7d021; --off:#f5f3ef; --off-2:#ebe7e1; --mute:#8d8590;
-  --disp:'Syne',system-ui,sans-serif; --body:'Manrope',system-ui,sans-serif; --ser:'Instrument Serif',Georgia,serif;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif; --ser:'Instrument Serif',Georgia,serif;
   --ease:cubic-bezier(.22,1,.36,1); --spring:cubic-bezier(.34,1.56,.64,1);
   --r:22px; --pad:clamp(20px,5vw,72px);
 }
@@ -49,7 +49,7 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 /* ---------- nav ---------- */
 .nav{position:fixed;top:14px;left:50%;translate:-50% 0;z-index:100;display:flex;align-items:center;gap:clamp(12px,3vw,34px);padding:8px 8px 8px 22px;border-radius:99px;background:rgba(18,13,20,.62);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.08);transition:translate .5s var(--ease),background .3s;width:max-content;max-width:calc(100% - 24px)}
 .nav.is-hidden{translate:-50% -140%}
-.logo{font:800 20px/1 var(--disp);letter-spacing:-.02em}
+.logo{font:700 20px/1 var(--disp);letter-spacing:-.02em}
 .logo span{color:var(--lime)}
 .nav-links{display:flex;gap:4px}
 .nav-links a{font-size:14px;font-weight:600;color:#cfc8d2;padding:8px 12px;border-radius:99px;transition:color .25s,background .25s}
@@ -67,7 +67,7 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 .hero-kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac);padding:9px 16px 9px 12px;border:1px solid rgba(234,216,230,.22);border-radius:99px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(201,242,75,.6);animation:ping 2.2s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 10px rgba(201,242,75,0)}100%{box-shadow:0 0 0 0 rgba(201,242,75,0)}}
-.hero-title{font:800 clamp(40px,4.7vw,84px)/.98 var(--disp);letter-spacing:-.04em;margin:26px 0 28px}
+.hero-title{font:700 clamp(40px,4.9vw,88px)/.98 var(--disp);letter-spacing:-.045em;margin:26px 0 28px}
 .hero-title .ln{display:block;overflow:hidden;padding:0 .08em .16em 0;margin-bottom:-.1em}
 .hero-title .ln>span{display:inline-block}
 .hero-title mark{background:var(--lime);color:var(--ink);padding:0 .14em;border-radius:.16em;display:inline-block;rotate:-3deg;margin-left:.04em}
@@ -80,13 +80,13 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 .btn-lime:hover{background:var(--off)}
 .founder{display:inline-flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border-radius:99px;border:1px solid rgba(255,255,255,.14);transition:border-color .3s,background .3s}
 .founder:hover{border-color:var(--mauve);background:rgba(183,132,167,.1)}
-.founder-mark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--off);color:var(--ink);font:800 17px/1 var(--disp)}
+.founder-mark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--off);color:var(--ink);font:700 17px/1 var(--disp)}
 .founder-txt{display:flex;flex-direction:column;font-size:14px;font-weight:700;line-height:1.25;white-space:nowrap}
 .founder-txt small{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 
 .hero-visual{position:relative;aspect-ratio:.86;width:100%;max-width:600px;justify-self:end}
 .hv-photo{position:absolute;inset:0 0 0 12%;border-radius:240px 240px var(--r) var(--r);overflow:hidden;background:var(--plum)}
-.hv-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.05)}
+.hv-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scale(1.04)}
 .hv-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(12,10,13,.55))}
 .hv-phone{position:absolute;left:-4%;bottom:-6%;width:40%;z-index:2}
 .phone{position:relative;aspect-ratio:9/19;border-radius:30px;padding:7px;background:#111;box-shadow:0 0 0 2px #2b2430,0 30px 60px -10px rgba(0,0,0,.7),0 0 70px -10px rgba(183,132,167,.5)}
@@ -133,17 +133,17 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 .mq-track{display:flex;width:max-content;animation:mq var(--mq-dur,38s) linear infinite}
 .mq-mauve .mq-track{animation-direction:reverse;--mq-dur:46s}
 .mq-row{display:flex;align-items:center}
-.mq span{font:800 clamp(20px,2.4vw,34px)/1 var(--disp);letter-spacing:-.02em;text-transform:uppercase;padding:0 26px;white-space:nowrap}
+.mq span{font:700 clamp(20px,2.4vw,34px)/1 var(--disp);letter-spacing:-.02em;text-transform:uppercase;padding:0 26px;white-space:nowrap}
 .mq i{font-style:normal;font-size:.9em}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- section heads ---------- */
-.reels-sec{position:relative;background:var(--off);color:var(--ink);padding:120px 0 120px;border-radius:44px 44px 0 0;z-index:4}
+.reels-sec{position:relative;background:var(--off);color:var(--ink);padding:120px 0 150px;border-radius:44px 44px 0 0;z-index:4}
 .sec-head{display:grid;grid-template-columns:auto 1fr minmax(260px,400px);gap:20px 40px;align-items:end;margin-bottom:44px}
-.sec-num{font:800 clamp(80px,11vw,170px)/.8 var(--disp);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--mauve-d)}
+.sec-num{font:700 clamp(80px,11vw,170px)/.8 var(--disp);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--mauve-d)}
 .kicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--mauve-d);display:flex;align-items:center;gap:10px}
 .kicker::before{content:"";width:28px;height:2px;background:currentColor}
-.sec-title h2{font:800 clamp(36px,5.2vw,78px)/1 var(--disp);letter-spacing:-.035em;margin-top:12px}
+.sec-title h2{font:700 clamp(36px,5.2vw,78px)/1 var(--disp);letter-spacing:-.035em;margin-top:12px}
 .sec-title h2 em{color:var(--mauve-d);font-size:1.08em}
 .sec-intro{color:#57505a;font-size:16px}
 
@@ -176,18 +176,12 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 .reel-more a{display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:var(--lime);color:var(--ink)}
 .reel-more a:hover{translate:0 -8px;rotate:-2deg}
 .more-star{font-size:30px;line-height:1;animation:spin 10s linear infinite;align-self:flex-start}
-.more-big{font:800 clamp(22px,1.9vw,32px)/1 var(--disp);letter-spacing:-.03em}
+.more-big{font:700 clamp(22px,1.9vw,32px)/1 var(--disp);letter-spacing:-.03em}
 .more-handle{font-size:12px;font-weight:700}
 
 /* reveal */
 [data-reveal]{opacity:0;translate:0 40px;transition:opacity .9s var(--ease),translate .9s var(--ease);transition-delay:var(--d,0ms)}
 [data-reveal].in{opacity:1;translate:0 0}
-
-/* next */
-.next-sec{background:var(--off);color:var(--ink);padding:0 0 140px}
-.next-sec .wrap{border-top:1.5px dashed #cfc8d2;padding-top:60px}
-.next-sec h2{font:800 clamp(24px,3vw,42px)/1.1 var(--disp);letter-spacing:-.03em;margin:14px 0 10px;color:#3b343e}
-.next-sec p:last-child{color:#6c6470}
 
 /* viewer */
 .viewer{position:fixed;inset:0;z-index:250;display:grid;place-items:center;padding:20px}
@@ -230,6 +224,248 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
   [data-in],[data-reveal]{opacity:1!important;translate:0 0!important;scale:1!important}
   .reach-line{stroke-dashoffset:0}.reach-area,.reach circle{opacity:1}
 }
+
+/* ================= sections 02+ ================= */
+section.dark,section.light{position:relative;border-radius:44px 44px 0 0;margin-top:-44px;padding:130px 0 150px}
+section.dark{background:var(--ink);color:var(--off)}
+section.light{background:var(--off);color:var(--ink)}
+#studio{z-index:5}#bts{z-index:6}#brands{z-index:7}#plans{z-index:8}#about{z-index:9}
+.dark .kicker{color:var(--mauve)}
+.dark .sec-title h2 em{color:var(--mauve)}
+.dark .sec-intro{color:#b9b1bd}
+.dark .sec-num{-webkit-text-stroke-color:var(--mauve)}
+.btn-ink{background:var(--ink);color:var(--off)}
+.btn-ink:hover{background:var(--mauve-d)}
+.dark .btn-ink{background:var(--lime);color:var(--ink)}
+.dark .btn-ink:hover{background:var(--off)}
+
+/* progress */
+.progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:120;pointer-events:none}
+.progress span{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--mauve),var(--lime));transform-origin:0 50%;transform:scaleX(var(--p,0))}
+
+/* ---------- studio: horizontal scroll ---------- */
+.studio-sec{padding:0!important}
+.studio-pin{position:relative}
+.studio-sticky{position:sticky;top:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 50px;overflow:hidden}
+.studio-top .sec-head{margin-bottom:34px}
+.studio-track-wrap{overflow:hidden}
+.studio-track{display:flex;gap:18px;padding:0 var(--pad);width:max-content;will-change:transform}
+.set{flex:0 0 auto;width:clamp(230px,22vw,330px)}
+.set:nth-child(even){margin-top:46px}
+.set-btn,.set-end a{position:relative;display:block;width:100%;aspect-ratio:720/993;border-radius:var(--r);overflow:hidden;background:var(--plum);text-align:left}
+.set-btn img{width:100%;height:100%;object-fit:cover;transition:scale 1s var(--ease),filter .6s}
+.set-btn:hover img{scale:1.07}
+.set-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,13,.35),transparent 30%,transparent 55%,rgba(12,10,13,.9))}
+.set-no{position:absolute;z-index:2;top:14px;left:16px;font:700 15px/1 var(--disp);color:var(--lime)}
+.set-cap{position:absolute;z-index:2;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:4px}
+.set-cap b{font:700 20px/1.1 var(--disp);letter-spacing:-.02em}
+.set-cap small{font-size:13px;color:#cdc5d1;opacity:0;translate:0 8px;transition:opacity .4s,translate .5s var(--ease)}
+.set-btn:hover .set-cap small,.set-btn:focus-visible .set-cap small{opacity:1;translate:0 0}
+.set-end a{display:flex;flex-direction:column;justify-content:space-between;padding:22px;background:var(--lime);color:var(--ink)}
+.set-end .more-big{font-size:clamp(30px,2.6vw,42px)}
+.studio-foot{display:flex;align-items:center;gap:20px;margin-top:40px}
+.hbar{flex:1;height:2px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+.hbar span{display:block;height:100%;background:var(--lime);transform-origin:0 50%;transform:scaleX(var(--h,0))}
+.studio-hint{font-size:13px;color:var(--mute);white-space:nowrap}
+
+/* ---------- tabs ---------- */
+.tabs,.case-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.tab{font-weight:700;font-size:15px;padding:12px 20px;border-radius:99px;border:1.5px solid #d6d0d8;color:#3b343e;transition:background .3s,color .3s,border-color .3s,translate .3s var(--spring)}
+.tab sup{font-size:10px;margin-left:5px;color:var(--mute)}
+.tab:hover{border-color:var(--ink);translate:0 -2px}
+.tab.is-on{background:var(--ink);color:var(--off);border-color:var(--ink)}
+.tab.is-on sup{color:var(--lime)}
+.tab-panel{animation:panelIn .7s var(--ease)}
+.tab-panel[hidden]{display:none}
+@keyframes panelIn{from{opacity:0;translate:0 24px}}
+.panel-sub{font:600 15px var(--body);color:#6c6470;margin-bottom:18px}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,15vw,230px);gap:14px}
+.bento-cell{position:relative;overflow:hidden;border-radius:var(--r);background:var(--off-2)}
+.bento-btn{display:block;width:100%;height:100%;position:relative}
+.bento-btn img,.bento-btn video{width:100%;height:100%;object-fit:cover;transition:scale .9s var(--ease)}
+.bento-btn:hover img,.bento-btn:hover video{scale:1.06}
+.bento-tag{position:absolute;top:12px;left:12px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:5px 9px;border-radius:99px}
+.bento-cell{clip-path:inset(0 0 100% 0 round var(--r));transition:clip-path 1s var(--ease)}
+.bento.in .bento-cell{clip-path:inset(0 0 0 0 round var(--r))}
+.bento-cell:nth-child(2){transition-delay:.08s}.bento-cell:nth-child(3){transition-delay:.16s}.bento-cell:nth-child(4){transition-delay:.24s}.bento-cell:nth-child(5){transition-delay:.32s}.bento-cell:nth-child(n+6){transition-delay:.4s}
+.bento-5 .bento-cell:nth-child(1){grid-column:span 2;grid-row:span 2}
+.bento-5 .bento-cell:nth-child(2){grid-row:span 2}
+.bento-4 .bento-cell:nth-child(1){grid-column:span 2;grid-row:span 2}
+.bento-4 .bento-cell:nth-child(4){grid-column:span 2}
+.bento-3{grid-template-columns:repeat(3,1fr)}
+.bento-3 .bento-cell{grid-row:span 2}
+.bento-8 .bento-cell:nth-child(1){grid-column:span 2;grid-row:span 2}
+.bento-8 .bento-cell:nth-child(5){grid-row:span 2}
+.bento-8 .bento-cell:nth-child(8){grid-column:span 2}
+
+/* ---------- brand case studies ---------- */
+.case-tab{display:flex;align-items:center;gap:10px;font:700 16px var(--disp);padding:14px 22px;border-radius:99px;border:1.5px solid rgba(255,255,255,.14);color:#cfc8d2;transition:background .3s,color .3s,border-color .3s}
+.case-tab span{font:700 12px var(--body);color:var(--mute)}
+.case-tab:hover{border-color:var(--mauve);color:var(--off)}
+.case-tab.is-on{background:var(--mauve);border-color:var(--mauve);color:var(--ink)}
+.case-tab.is-on span{color:var(--ink)}
+.case{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center;background:linear-gradient(145deg,#1b1320,#120d15);border:1px solid rgba(255,255,255,.07);border-radius:36px;padding:clamp(26px,4vw,56px);overflow:hidden;position:relative}
+.case::before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(183,132,167,.28),transparent 65%);pointer-events:none}
+.case-field{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.case h3{font:700 clamp(32px,3.6vw,54px)/1 var(--disp);letter-spacing:-.035em;margin:12px 0 26px}
+.case-block{padding:18px 0;border-top:1px solid rgba(255,255,255,.1)}
+.case-lbl{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mauve);margin-bottom:8px}
+.case-block p{font-size:18px;color:#e3dde6;line-height:1.45}
+.case-did li{position:relative;padding-left:24px;margin:7px 0;color:#d3ccd6}
+.case-did li::before{content:"✦";position:absolute;left:0;color:var(--lime);font-size:13px;top:2px}
+.case-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.case-tags span{font-size:13px;font-weight:600;padding:7px 13px;border-radius:99px;background:rgba(234,216,230,.08);border:1px solid rgba(234,216,230,.16);color:var(--lilac)}
+.case-note{font-size:14px;color:#b9b1bd;margin:-6px 0 22px;padding-left:12px;border-left:2px solid var(--lime)}
+.case-stage{position:relative;min-height:540px;display:flex;align-items:center;justify-content:center}
+.mk-phone{position:relative;z-index:2;width:min(250px,46%);rotate:-4deg;transition:rotate .8s var(--ease)}
+.case:hover .mk-phone{rotate:-1deg}
+.mk-phone .phone video{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px)}
+.phone-light{background:#fff}
+.ig-app{position:absolute;inset:7px;border-radius:24px;overflow:hidden;background:#fff;color:#111;padding:34px 0 0}
+.ig-top{font:700 12px var(--body);padding:0 12px 8px}
+.ig-prof{display:flex;align-items:center;gap:10px;padding:0 12px}
+.ig-av{width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--mauve)}
+.ig-av img{width:100%;height:100%;object-fit:cover}
+.ig-stats{display:flex;gap:10px;font-size:9px;color:#555}
+.ig-stats i{font-style:normal}
+.ig-name{font-size:10px;font-weight:700;padding:8px 12px 10px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.ig-grid span{aspect-ratio:4/5;overflow:hidden;background:#eee}
+.ig-grid img{width:100%;height:100%;object-fit:cover}
+.mk-feed{position:absolute;right:0;top:50%;translate:0 -50%;width:min(300px,52%);padding:10px;border-radius:22px;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);rotate:5deg;transition:rotate .8s var(--ease),translate .8s var(--ease)}
+.mk-feed .ig-grid{gap:4px}
+.mk-feed .ig-grid span{border-radius:6px}
+.case:hover .mk-feed{rotate:2deg;translate:-10px -50%}
+.mk-phone:has(+ .mk-feed){margin-right:28%}
+.mk-fan{position:absolute;right:0;top:50%;width:min(280px,48%);aspect-ratio:4/5;translate:0 -50%}
+.mk-fan span{position:absolute;inset:0;border-radius:16px;overflow:hidden;box-shadow:0 30px 50px -25px rgba(0,0,0,.8);rotate:calc(var(--k)*5deg - 4deg);translate:calc(var(--k)*18px) calc(var(--k)*-10px);transition:rotate .7s var(--ease),translate .7s var(--ease)}
+.mk-fan img{width:100%;height:100%;object-fit:cover}
+.case:hover .mk-fan span{rotate:calc(var(--k)*9deg - 8deg);translate:calc(var(--k)*34px) calc(var(--k)*-14px)}
+.mk-phone:has(+ .mk-fan){margin-right:30%}
+
+/* ---------- plans ---------- */
+.plan-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.plan.is-out{display:none}
+.plan-btn{display:flex;flex-direction:column;width:100%;text-align:left;border-radius:26px;padding:14px 14px 18px;background:#fff;border:1px solid #e5e0e6;transition:translate .5s var(--ease),box-shadow .5s var(--ease)}
+.plan-btn:hover{translate:0 -8px;box-shadow:0 30px 50px -28px rgba(42,21,48,.45)}
+.pc-stack{position:relative;aspect-ratio:16/11;margin-bottom:16px}
+.pc-page{position:absolute;inset:0;border-radius:14px;overflow:hidden;background:var(--off-2);box-shadow:0 10px 24px -14px rgba(0,0,0,.4);transition:rotate .6s var(--ease),translate .6s var(--ease);z-index:calc(3 - var(--k))}
+.pc-page img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pc-page[style*="--k:1"]{rotate:3deg;translate:6px 2px}
+.pc-page[style*="--k:2"]{rotate:-3deg;translate:-6px 4px}
+.plan-btn:hover .pc-page[style*="--k:1"]{rotate:8deg;translate:26px -6px}
+.plan-btn:hover .pc-page[style*="--k:2"]{rotate:-8deg;translate:-26px -2px}
+.pc-info{display:flex;flex-direction:column;gap:4px;padding:0 4px}
+.pc-type{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mauve-d)}
+.pc-info b{font:700 20px/1.15 var(--disp);letter-spacing:-.02em}
+.pc-count{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.pc-count i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink);font-weight:700;margin-top:-6px;transition:rotate .4s var(--spring)}
+.plan-btn:hover .pc-count i{rotate:45deg}
+
+/* ---------- about ---------- */
+.about-sec .sec-head{grid-template-columns:auto 1fr}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px);align-items:start}
+.about-photo{position:relative;border-radius:200px 200px var(--r) var(--r);overflow:hidden;aspect-ratio:3/4}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-stamp{position:absolute;left:18px;bottom:18px;font-size:13px;font-weight:700;background:var(--lime);color:var(--ink);padding:8px 14px;border-radius:99px}
+.about-copy p{font-size:17px;color:#c8c0cc;margin-bottom:16px;max-width:640px}
+.about-copy .about-lead{font:600 clamp(22px,2.2vw,32px)/1.25 var(--disp);letter-spacing:-.02em;color:var(--off)}
+.about-lead a{color:var(--lime);background:linear-gradient(var(--lime),var(--lime)) 0 100%/100% 2px no-repeat;transition:background-size .4s var(--ease)}
+.about-lead a:hover{background-size:0 2px;background-position:100% 100%}
+.svc-list{margin-top:34px;border-top:1px solid rgba(255,255,255,.1)}
+.svc{display:grid;grid-template-columns:44px 1fr 1.2fr 30px;gap:16px;align-items:center;padding:20px 6px;border-bottom:1px solid rgba(255,255,255,.1);transition:background .35s,padding .35s var(--ease);border-radius:14px;cursor:default}
+.svc-no{font-size:13px;font-weight:700;color:var(--mute)}
+.svc b{font:700 clamp(18px,1.6vw,24px)/1.1 var(--disp);letter-spacing:-.02em}
+.svc-txt{font-size:14px;color:#a9a0ad}
+.svc-arrow{color:var(--lime);opacity:0;translate:-8px 0;transition:opacity .3s,translate .4s var(--ease)}
+.svc:hover{background:rgba(183,132,167,.1);padding-left:16px}
+.svc:hover .svc-arrow{opacity:1;translate:0 0}
+.svc-float{position:fixed;left:0;top:0;width:220px;aspect-ratio:4/5;border-radius:18px;overflow:hidden;pointer-events:none;z-index:60;opacity:0;scale:.6;transition:opacity .3s,scale .4s var(--ease);transform:translate3d(var(--fx,0),var(--fy,0),0) translate(24px,-50%) rotate(-4deg)}
+.svc-float.on{opacity:1;scale:1}
+.svc-float img{width:100%;height:100%;object-fit:cover}
+.own-wrap{margin-top:90px}
+.own-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.own:nth-child(even){margin-top:40px}
+.own-btn{position:relative;display:block;width:100%;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:var(--plum)}
+.own-btn img{width:100%;height:100%;object-fit:cover;transition:scale .8s var(--ease)}
+.own-btn:hover img{scale:1.06}
+.own-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(12,10,13,.85))}
+.own-cap{position:absolute;z-index:2;left:14px;right:14px;bottom:14px;font:700 15px/1.2 var(--disp);text-align:left}
+
+/* ---------- contact ---------- */
+.contact-sec{position:relative;z-index:10;margin-top:-44px;border-radius:44px 44px 0 0;background:var(--mauve);color:var(--ink);padding:0 0 30px;overflow:hidden}
+.contact-mq{background:var(--ink);color:var(--lime);padding:20px 0;overflow:hidden;border-radius:44px 44px 0 0}
+.contact-mq span{font:700 clamp(28px,4vw,56px)/1 var(--disp);letter-spacing:-.03em;padding:0 30px;white-space:nowrap}
+.contact-mq i{font-style:normal;font-size:30px}
+.contact-mq .mq-row{display:flex;align-items:center}
+.contact-inner{padding-top:110px;padding-bottom:110px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.contact-inner h2{font:700 clamp(44px,7vw,120px)/.95 var(--disp);letter-spacing:-.05em;max-width:1100px}
+.contact-inner h2 em{color:var(--off);font-size:1.08em}
+.contact-inner p{font-size:19px;max-width:520px;margin:26px 0 36px;color:#2a1530}
+.contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn-big{font-size:18px;padding:20px 32px;background:var(--ink);color:var(--lime)}
+.btn-big:hover{background:var(--lime);color:var(--ink)}
+.btn-line{border:1.5px solid rgba(12,10,13,.35);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--off)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:600;border-top:1.5px solid rgba(12,10,13,.2);padding-top:26px}
+
+/* viewer additions */
+.viewer-box.is-wide{aspect-ratio:auto;height:auto;width:min(1100px,92vw);max-height:86vh}
+.viewer-box.is-wide .viewer-media{height:auto;max-height:80vh;display:grid;place-items:center;background:#0f0b11}
+.viewer-box.is-wide .viewer-media img{width:auto;max-width:100%;height:auto;max-height:80vh;object-fit:contain}
+.viewer-count{margin-left:auto;font:600 13px var(--body);color:var(--mute)}
+.viewer-nav{position:absolute;top:50%;translate:0 -50%;width:50px;height:50px;border-radius:50%;background:rgba(245,243,239,.92);color:var(--ink);font-size:20px;font-weight:700;transition:background .25s,scale .3s var(--spring)}
+.viewer-nav:hover{background:var(--lime);scale:1.08}
+.viewer-prev{left:-72px}.viewer-next{right:-72px}
+.viewer-nav[hidden]{display:none}
+.viewer-media>*{animation:fade .4s forwards;opacity:0}
+
+/* responsive 2 */
+@media (max-width:1180px){
+  .plan-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .case{grid-template-columns:1fr}
+  .case-stage{min-height:480px}
+}
+@media (max-width:900px){
+  section.dark,section.light{padding:100px 0 120px;border-radius:30px 30px 0 0;margin-top:-30px}
+  .studio-sticky{position:relative;min-height:0;padding:100px 0 60px}
+  .studio-track-wrap{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .studio-track-wrap::-webkit-scrollbar{display:none}
+  .studio-track{transform:none!important}
+  .set{scroll-snap-align:start;width:68vw;max-width:300px}
+  .set:nth-child(even){margin-top:0}
+  .set-cap small{opacity:1;translate:0 0}
+  .studio-hint{display:none}
+  .bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:42vw}
+  .bento-3{grid-template-columns:repeat(2,1fr)}
+  .bento-3 .bento-cell{grid-row:span 1}.bento-3 .bento-cell:first-child{grid-column:span 2;grid-row:span 2}
+  .bento-5 .bento-cell:nth-child(2){grid-row:span 1}
+  .bento-8 .bento-cell:nth-child(5){grid-row:span 1}
+  .about-grid{grid-template-columns:1fr}
+  .about-photo{max-width:420px}
+  .svc{grid-template-columns:34px 1fr 24px}
+  .svc-txt{grid-column:2/3;margin-top:-10px}
+  .svc-arrow{grid-row:1;grid-column:3}
+  .own-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .viewer-prev{left:6px}.viewer-next{right:6px}
+  .viewer-nav{top:auto;bottom:-70px;translate:0 0}
+  .contact-sec{border-radius:30px 30px 0 0;margin-top:-30px}
+  .contact-mq{border-radius:30px 30px 0 0}
+}
+@media (max-width:640px){
+  .plan-grid{grid-template-columns:repeat(1,minmax(0,1fr));gap:16px}
+  .case{padding:22px;border-radius:26px}
+  .case-stage{min-height:400px}
+  .mk-phone{width:52%}
+  .tab,.case-tab{font-size:14px;padding:10px 15px}
+  .case-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);padding:0 var(--pad)}
+  .case-tab{white-space:nowrap}
+  .contact-inner{padding-top:80px;padding-bottom:80px}
+  .foot{flex-direction:column;text-align:center}
+}
+@media (min-width:641px) and (max-width:1180px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -239,7 +475,7 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 <header class="nav" data-nav>
   <a class="logo" href="#top" aria-label="Donia Alaa, back to top">Donia<span>.</span></a>
   <nav class="nav-links" aria-label="Sections">
-    <a href="#reels">Reels</a><a href="#studio">Studio</a><a href="#brands">Brands</a><a href="#plans">Plans</a><a href="#about">About</a>
+    <a href="#reels">Reels</a><a href="#studio">Studio</a><a href="#brands">Brands</a><a href="#plans">Plans</a><a href="#about">About</a><a href="#contact">Contact</a>
   </nav>
   <a class="nav-cta" href="https://wa.me/201140859638" target="_blank" rel="noopener" data-magnetic>Let&rsquo;s talk <span aria-hidden="true">↗</span></a>
 </header>
@@ -268,7 +504,7 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
 
     <div class="hero-visual" data-parallax>
       <figure class="hv-photo" data-in style="--i:2">
-        <img src="images/hero-frame-1.jpg" alt="Donia Alaa speaking to camera with a microphone in her studio" fetchpriority="high">
+        <img src="images/hero-portrait.jpg" alt="Donia Alaa smiling in the studio, in front of a warm golden light" fetchpriority="high">
       </figure>
       <figure class="hv-phone" data-in style="--i:4" data-depth="1.6">
         <div class="phone">
@@ -315,23 +551,129 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
   </div>
 </section>
 
-<section class="next-sec" id="studio">
-  <div class="wrap">
-    <p class="kicker">Coming next in this preview</p>
-    <h2>Studio · Behind the scenes · Brand work · Plans · About · Contact</h2>
-    <p>These sections follow the same colors and motion once you approve this first part.</p>
+
+<section class="studio-sec dark" id="studio">
+  <div class="studio-pin" data-hscroll>
+    <div class="studio-sticky">
+      <div class="wrap studio-top">
+        <header class="sec-head"><span class="sec-num" aria-hidden="true">02</span><div class="sec-title"><p class="kicker" data-reveal>The studio</p><h2 data-reveal>Ten sets. <em>One</em> roof.</h2></div><p class="sec-intro" data-reveal>Every corner of the studio is styled and lit for a different kind of story, so a brand can shoot a whole month of content in one day.</p></header>
+      </div>
+      <div class="studio-track-wrap">
+        <ul class="studio-track" data-track><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="0" aria-label="View the Brick Wall Desk set larger"><img src="images/studio-brick-wall-desk.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">01</span><span class="set-cap"><b>Brick Wall Desk</b><small>Founder talks and office reels</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="1" aria-label="View the Curtain Office set larger"><img src="images/studio-curtain-office.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">02</span><span class="set-cap"><b>Curtain Office</b><small>Desk interviews in soft daylight</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="2" aria-label="View the Conversation Set set larger"><img src="images/studio-conversation-set.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">03</span><span class="set-cap"><b>Conversation Set</b><small>Two-person podcasts and interviews</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="3" aria-label="View the Armchair &amp; Sunflowers set larger"><img src="images/studio-armchair-sunflowers.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">04</span><span class="set-cap"><b>Armchair &amp; Sunflowers</b><small>Warm, personal storytelling</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="4" aria-label="View the Lamp Desk set larger"><img src="images/studio-lamp-desk.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">05</span><span class="set-cap"><b>Lamp Desk</b><small>Evening-light talking heads</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="5" aria-label="View the Lounge Corner set larger"><img src="images/studio-lounge-corner.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">06</span><span class="set-cap"><b>Lounge Corner</b><small>Relaxed sit-down content</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="6" aria-label="View the Wood-Slat Office set larger"><img src="images/studio-wood-slat-office.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">07</span><span class="set-cap"><b>Wood-Slat Office</b><small>Executive portraits and explainers</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="7" aria-label="View the Brown Armchair set larger"><img src="images/studio-brown-armchair.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">08</span><span class="set-cap"><b>Brown Armchair</b><small>Single-guest interviews</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="8" aria-label="View the The Sofa Set set larger"><img src="images/studio-sofa-set.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">09</span><span class="set-cap"><b>The Sofa Set</b><small>Group chats and lifestyle scenes</small></span></button></li><li class="set" data-cursor="View"><button type="button" class="set-btn" data-gallery="studio" data-index="9" aria-label="View the Wood-Slat Corner set larger"><img src="images/studio-wood-slat-corner.jpg" alt="" loading="lazy" decoding="async"><span class="set-no">10</span><span class="set-cap"><b>Wood-Slat Corner</b><small>Portraits and product close-ups</small></span></button></li>
+          <li class="set set-end"><a href="https://lumexeda-studio.vercel.app/" target="_blank" rel="noopener" data-cursor="Open"><span class="more-star" aria-hidden="true">✦</span><span class="more-big">Book the<br>studio</span><span class="more-handle">Lumexeda Studio &amp; Media ↗</span></a></li>
+        </ul>
+      </div>
+      <div class="wrap studio-foot"><div class="hbar"><span data-hbar></span></div><span class="studio-hint">Scroll to move through the sets</span></div>
+    </div>
   </div>
+</section>
+<section class="bts-sec light" id="bts">
+  <div class="wrap">
+    <header class="sec-head"><span class="sec-num" aria-hidden="true">03</span><div class="sec-title"><p class="kicker" data-reveal>Behind the scenes</p><h2 data-reveal>How the <em>work</em> gets made.</h2></div><p class="sec-intro" data-reveal>From the candle table to the clinic, this is the side of the shoot a client usually doesn&rsquo;t see. Grouped by brand, so you can follow one project from setup to final frame.</p></header>
+    <div class="tabs" role="tablist" aria-label="Behind the scenes by brand" data-tabs><button type="button" role="tab" class="tab is-on" id="bt-nubet" aria-controls="bp-nubet" aria-selected="true" data-tab="nubet">NUBET<sup>05</sup></button><button type="button" role="tab" class="tab" id="bt-halawa" aria-controls="bp-halawa" aria-selected="false" data-tab="halawa">Halawa Flowers<sup>04</sup></button><button type="button" role="tab" class="tab" id="bt-clinics" aria-controls="bp-clinics" aria-selected="false" data-tab="clinics">Clinics &amp; offices<sup>03</sup></button><button type="button" role="tab" class="tab" id="bt-studio" aria-controls="bp-studio" aria-selected="false" data-tab="studio">Studio sessions<sup>08</sup></button></div>
+    <div data-panels><div class="tab-panel is-on" role="tabpanel" id="bp-nubet" aria-labelledby="bt-nubet"><p class="panel-sub">Candle product shoot</p><ul class="bento bento-5"><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-nubet" data-index="0" aria-label="View larger: NUBET candles on the fur table before the shoot"><img src="images/photo-nubet-shoot.jpg" alt="NUBET candles on the fur table before the shoot" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="Play"><button type="button" class="bento-btn" data-gallery="bts-nubet" data-index="1" aria-label="Play: Candle product film from the NUBET set"><video src="videos/nubet-set.mp4" poster="images/poster-nubet-set.jpg" muted loop playsinline autoplay preload="none" aria-hidden="true"></video><span class="bento-tag">Video</span></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-nubet" data-index="2" aria-label="View larger: NUBET candles on the fur rug, wide"><img src="images/nubet-set-1.jpg" alt="NUBET candles on the fur rug, wide" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-nubet" data-index="3" aria-label="View larger: Candle detail from the NUBET set"><img src="images/photo-nubet-detail.jpg" alt="Candle detail from the NUBET set" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-nubet" data-index="4" aria-label="View larger: NUBET candles on the fur rug, closer"><img src="images/nubet-set-2.jpg" alt="NUBET candles on the fur rug, closer" loading="lazy" decoding="async"></button></li></ul></div><div class="tab-panel" role="tabpanel" id="bp-halawa" aria-labelledby="bt-halawa" hidden><p class="panel-sub">Filming at the flower shop</p><ul class="bento bento-4"><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-halawa" data-index="0" aria-label="View larger: Filming the florist behind the flower shop counter"><img src="images/photo-halawa-1.jpg" alt="Filming the florist behind the flower shop counter" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-halawa" data-index="1" aria-label="View larger: Camera on the florist building a bouquet"><img src="images/photo-halawa-2.jpg" alt="Camera on the florist building a bouquet" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-halawa" data-index="2" aria-label="View larger: Flower corner with license-plate wall during the shoot"><img src="images/x-0a2937962d.jpg" alt="Flower corner with license-plate wall during the shoot" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-halawa" data-index="3" aria-label="View larger: Florist handing over a finished bouquet"><img src="images/photo-halawa-3.jpg" alt="Florist handing over a finished bouquet" loading="lazy" decoding="async"></button></li></ul></div><div class="tab-panel" role="tabpanel" id="bp-clinics" aria-labelledby="bt-clinics" hidden><p class="panel-sub">On location with doctors and founders</p><ul class="bento bento-3"><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-clinics" data-index="0" aria-label="View larger: Filming Dr Menna in her clinic, softbox and camera in position"><img src="images/photo-menna-clinic.jpg" alt="Filming Dr Menna in her clinic, softbox and camera in position" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-clinics" data-index="1" aria-label="View larger: Filming a clinic session, monitor in frame"><img src="images/photo-bts-clinic-camera.jpg" alt="Filming a clinic session, monitor in frame" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-clinics" data-index="2" aria-label="View larger: Filming an office interview at a client&#x27;s desk"><img src="images/photo-bts-office-wide.jpg" alt="Filming an office interview at a client&#x27;s desk" loading="lazy" decoding="async"></button></li></ul></div><div class="tab-panel" role="tabpanel" id="bp-studio" aria-labelledby="bt-studio" hidden><p class="panel-sub">Portraits and shoots on the cyclorama</p><ul class="bento bento-8"><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="0" aria-label="View larger: Donia shooting a client session on the Sony camera"><img src="images/x-a4eefe2c82.jpg" alt="Donia shooting a client session on the Sony camera" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="1" aria-label="View larger: Camera monitor framing a founder portrait on the white cyclorama"><img src="images/x-30822adaaf.jpg" alt="Camera monitor framing a founder portrait on the white cyclorama" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="2" aria-label="View larger: White-cyclorama studio portrait, pinstripe suit"><img src="images/x-547536c15e.jpg" alt="White-cyclorama studio portrait, pinstripe suit" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="3" aria-label="View larger: Adjusting the camera during a studio session"><img src="images/x-2209d57851.jpg" alt="Adjusting the camera during a studio session" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="4" aria-label="View larger: Founder studio portrait, beige suit"><img src="images/x-86fa845e33.jpg" alt="Founder studio portrait, beige suit" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="5" aria-label="View larger: Donia framing a seated portrait session"><img src="images/x-8fa676f7a5.jpg" alt="Donia framing a seated portrait session" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="6" aria-label="View larger: Silhouette portrait against blue light in the studio"><img src="images/x-77edb8f7aa.jpg" alt="Silhouette portrait against blue light in the studio" loading="lazy" decoding="async"></button></li><li class="bento-cell" data-cursor="View"><button type="button" class="bento-btn" data-gallery="bts-studio" data-index="7" aria-label="View larger: The white cyclorama with lights on both sides"><img src="images/photo-studio-cyclorama-wide.jpg" alt="The white cyclorama with lights on both sides" loading="lazy" decoding="async"></button></li></ul></div></div>
+  </div>
+</section>
+<section class="brands-sec dark" id="brands">
+  <div class="wrap">
+    <header class="sec-head"><span class="sec-num" aria-hidden="true">04</span><div class="sec-title"><p class="kicker" data-reveal>Brand work</p><h2 data-reveal>Case studies, <em>start</em> to post.</h2></div><p class="sec-intro" data-reveal>A closer look at four brands: what each one needed, what I made for them, and how it looks on their feed.</p></header>
+    <div class="case-tabs" role="tablist" aria-label="Brand case studies" data-tabs><button type="button" role="tab" class="case-tab is-on" id="ct-nubet" aria-controls="cp-nubet" aria-selected="true" data-tab="nubet"><span>01</span>NUBET</button><button type="button" role="tab" class="case-tab" id="ct-halawa" aria-controls="cp-halawa" aria-selected="false" data-tab="halawa"><span>02</span>Halawa Flowers</button><button type="button" role="tab" class="case-tab" id="ct-farrag" aria-controls="cp-farrag" aria-selected="false" data-tab="farrag"><span>03</span>Ahmed Farrag · InOut Studio</button><button type="button" role="tab" class="case-tab" id="ct-menna" aria-controls="cp-menna" aria-selected="false" data-tab="menna"><span>04</span>Dr Menna Abdelhafez</button></div>
+    <div data-panels><article class="case tab-panel is-on" role="tabpanel" id="cp-nubet" aria-labelledby="ct-nubet">
+  <div class="case-copy">
+    <p class="case-field">Handmade candles · Product brand</p>
+    <h3>NUBET</h3>
+    <div class="case-block"><span class="case-lbl">What they needed</span><p>A quiet-luxury look that makes a handmade candle feel premium in a crowded feed.</p></div>
+    <div class="case-block"><span class="case-lbl">What I did</span><ul class="case-did"><li>Styled product shoots on velvet, stone and fur</li><li>Feed designs, including the holiday carousel</li><li>Short reels: unboxing, the lit candle, the full range</li></ul></div>
+    <div class="case-tags"><span>Product shoot</span><span>Feed design</span><span>Reels</span></div>
+    <button type="button" class="btn btn-ink" data-gallery="case-nubet" data-index="0" data-magnetic>See all the work <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="case-stage"><div class="mk-phone"><div class="phone"><span class="phone-notch" aria-hidden="true"></span><video muted loop playsinline autoplay preload="none" poster="images/nubet-reel-a.jpg" data-lazy-src="videos/nubet-reel-a.mp4" aria-hidden="true"></video><span class="phone-ui" aria-hidden="true"><b>nubet</b><span>Reel</span></span></div></div><div class="mk-feed"><div class="ig-grid"><span><img src="images/nubet-post-1.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-2.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-3.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-4.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-5.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-6.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-7.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-8.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/nubet-post-9.jpg" alt="" loading="lazy" decoding="async"></span></div></div></div>
+</article><article class="case tab-panel" role="tabpanel" id="cp-halawa" aria-labelledby="ct-halawa" hidden>
+  <div class="case-copy">
+    <p class="case-field">Florist · Gifting brand</p>
+    <h3>Halawa Flowers</h3>
+    <div class="case-block"><span class="case-lbl">What they needed</span><p>A feed that sells the feeling of gifting, not only the bouquet.</p></div>
+    <div class="case-block"><span class="case-lbl">What I did</span><ul class="case-did"><li>Filmed the florist at work, in the shop and in the car</li><li>Designed the feed around boxes, bouquets and moments</li><li>Wrote a three-month strategy with a competitor study and a shot list</li></ul></div>
+    <div class="case-tags"><span>Reels</span><span>Feed design</span><span>Strategy</span><span>On-location shoot</span></div>
+    <button type="button" class="btn btn-ink" data-gallery="case-halawa" data-index="0" data-magnetic>See all the work <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="case-stage"><div class="mk-phone"><div class="phone"><span class="phone-notch" aria-hidden="true"></span><video muted loop playsinline autoplay preload="none" poster="images/halawa-reel-a.jpg" data-lazy-src="videos/halawa-reel-a.mp4" aria-hidden="true"></video><span class="phone-ui" aria-hidden="true"><b>halawa.flowers</b><span>Reel</span></span></div></div><div class="mk-feed"><div class="ig-grid"><span><img src="images/halawa-design-1.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-2.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-3.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-4.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-5.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-6.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-7.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-8.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/halawa-design-9.jpg" alt="" loading="lazy" decoding="async"></span></div></div></div>
+</article><article class="case tab-panel" role="tabpanel" id="cp-farrag" aria-labelledby="ct-farrag" hidden>
+  <div class="case-copy">
+    <p class="case-field">Architecture &amp; interiors · Founder brand</p>
+    <h3>Ahmed Farrag · InOut Studio</h3>
+    <div class="case-block"><span class="case-lbl">What they needed</span><p>A personal brand for the founder that feels as considered as the spaces he designs.</p></div>
+    <div class="case-block"><span class="case-lbl">What I did</span><ul class="case-did"><li>Portrait-led post designs with one clear line each</li><li>Carousels: Beyond the ordinary, Built on conviction</li><li>A consistent dark, editorial look across the grid</li></ul></div>
+    <div class="case-tags"><span>Personal branding</span><span>Post design</span><span>Carousels</span></div>
+    <button type="button" class="btn btn-ink" data-gallery="case-farrag" data-index="0" data-magnetic>See all the work <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="case-stage"><div class="mk-phone"><div class="phone phone-light"><span class="phone-notch" aria-hidden="true"></span><div class="ig-app"><div class="ig-top"><b>inout.studio</b></div><div class="ig-prof"><span class="ig-av"><img src="images/farag-post-1.jpg" alt="" loading="lazy" decoding="async"></span><span class="ig-stats"><i><b>Posts</b></i><i><b>Reels</b></i><i><b>Tagged</b></i></span></div><p class="ig-name">Ahmed Farrag · Founder &amp; CEO</p><div class="ig-grid"><span><img src="images/farag-post-1.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-2.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-3.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-4.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-5.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-6.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-7.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-8.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/farag-post-9.jpg" alt="" loading="lazy" decoding="async"></span></div></div></div></div><div class="mk-fan"><span style="--k:0"><img src="images/farag-carousel-1.jpg" alt="" loading="lazy" decoding="async"></span><span style="--k:1"><img src="images/farag-carousel-2.jpg" alt="" loading="lazy" decoding="async"></span><span style="--k:2"><img src="images/farag-carousel-3.jpg" alt="" loading="lazy" decoding="async"></span><span style="--k:3"><img src="images/farag-carousel-4.jpg" alt="" loading="lazy" decoding="async"></span></div></div>
+</article><article class="case tab-panel" role="tabpanel" id="cp-menna" aria-labelledby="ct-menna" hidden>
+  <div class="case-copy">
+    <p class="case-field">Aesthetic surgeon · Personal brand</p>
+    <h3>Dr Menna Abdelhafez</h3>
+    <div class="case-block"><span class="case-lbl">What they needed</span><p>To move from a social media presence to a doctor people recognise and trust.</p></div>
+    <div class="case-block"><span class="case-lbl">What I did</span><ul class="case-did"><li>Studio photoshoot on the white cyclorama</li><li>Campaign banner, posters and expert carousels</li><li>Monthly content plans with reel scripts, hooks and captions</li></ul></div>
+    <div class="case-tags"><span>Photoshoot</span><span>Design</span><span>Monthly plans</span><span>Reel scripts</span></div><p class="case-note">Patient privacy first: no patient faces and no before-and-after content.</p>
+    <button type="button" class="btn btn-ink" data-gallery="case-menna" data-index="0" data-magnetic>See all the work <span aria-hidden="true">→</span></button>
+  </div>
+  <div class="case-stage"><div class="mk-phone"><div class="phone phone-light"><span class="phone-notch" aria-hidden="true"></span><div class="ig-app"><div class="ig-top"><b>dr_menna.abdelhafez</b></div><div class="ig-prof"><span class="ig-av"><img src="images/x-bf0646b06f.jpg" alt="" loading="lazy" decoding="async"></span><span class="ig-stats"><i><b>Posts</b></i><i><b>Reels</b></i><i><b>Tagged</b></i></span></div><p class="ig-name">Dr Menna Abdelhafez</p><div class="ig-grid"><span><img src="images/x-bf0646b06f.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-2b470f170f.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-4cd16da622.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-596154d157.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-5b02c42f4d.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-b19c0fe0fc.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-a108b7964e.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="images/x-e7b2d2eb3d.jpg" alt="" loading="lazy" decoding="async"></span></div></div></div></div><div class="mk-fan"><span style="--k:0"><img src="images/x-4cd16da622.jpg" alt="" loading="lazy" decoding="async"></span><span style="--k:1"><img src="images/x-596154d157.jpg" alt="" loading="lazy" decoding="async"></span><span style="--k:2"><img src="images/x-5b02c42f4d.jpg" alt="" loading="lazy" decoding="async"></span><span style="--k:3"><img src="images/x-b19c0fe0fc.jpg" alt="" loading="lazy" decoding="async"></span></div></div>
+</article></div>
+  </div>
+</section>
+<section class="plans-sec light" id="plans">
+  <div class="wrap">
+    <header class="sec-head"><span class="sec-num" aria-hidden="true">05</span><div class="sec-title"><p class="kicker" data-reveal>Plans &amp; proposals</p><h2 data-reveal>Strategy you can <em>see</em>.</h2></div><p class="sec-intro" data-reveal>Content strategies, monthly plans, competitor studies and shooting plans, written for real brands and clinics. Open any one to read it page by page.</p></header>
+    <div class="filters" role="group" aria-label="Filter plans by industry" data-reveal><button type="button" class="chip is-on" data-pfilter="all" aria-pressed="true">All<sup>11</sup></button><button type="button" class="chip" data-pfilter="product" aria-pressed="false">Product brands<sup>04</sup></button><button type="button" class="chip" data-pfilter="health" aria-pressed="false">Clinics &amp; beauty<sup>05</sup></button><button type="button" class="chip" data-pfilter="personal" aria-pressed="false">Personal brands<sup>02</sup></button></div>
+    <ul class="plan-grid" data-plans><li class="plan" data-group="product" data-reveal><button type="button" class="plan-btn" data-gallery="plan-0" data-index="0" data-cursor="Open" aria-label="Open Halawa Flowers, Strategy proposal, 4 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-85ffb2e170.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-c838f02ba8.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-832f019a3b.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Strategy proposal</span><b>Halawa Flowers</b><span class="pc-count">4 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="product" data-reveal><button type="button" class="plan-btn" data-gallery="plan-1" data-index="0" data-cursor="Open" aria-label="Open NARMEN × Lumexeda, Brand growth proposal, 4 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-cd1489887a.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-bd4b1a8af0.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-b2290757af.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Brand growth proposal</span><b>NARMEN × Lumexeda</b><span class="pc-count">4 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="health" data-reveal><button type="button" class="plan-btn" data-gallery="plan-2" data-index="0" data-cursor="Open" aria-label="Open DONY Beauty House, Strategic proposal, 4 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-c5edd2cf2b.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-5e50224e40.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-cb58900f15.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Strategic proposal</span><b>DONY Beauty House</b><span class="pc-count">4 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="health" data-reveal><button type="button" class="plan-btn" data-gallery="plan-3" data-index="0" data-cursor="Open" aria-label="Open Dr Aya Saied Elnahas, Strategic proposal, 4 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-18ac2b0e98.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-72a08f442b.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-2875b50d72.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Strategic proposal</span><b>Dr Aya Saied Elnahas</b><span class="pc-count">4 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="health" data-reveal><button type="button" class="plan-btn" data-gallery="plan-4" data-index="0" data-cursor="Open" aria-label="Open Lucin Clinic, Strategy and monthly plan, 4 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-ad78cad891.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-4c05b13340.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-2271085fbf.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Strategy and monthly plan</span><b>Lucin Clinic</b><span class="pc-count">4 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="health" data-reveal><button type="button" class="plan-btn" data-gallery="plan-5" data-index="0" data-cursor="Open" aria-label="Open Dr Menna Abdelhafez, Monthly content plans, 4 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-e8f7bbfada.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-f3db052c79.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-90210aa216.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Monthly content plans</span><b>Dr Menna Abdelhafez</b><span class="pc-count">4 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="personal" data-reveal><button type="button" class="plan-btn" data-gallery="plan-6" data-index="0" data-cursor="Open" aria-label="Open Mai, Strategy, plan and content bank, 10 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-507dd66cbf.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-07c02a7b5f.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-f84f833e4c.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Strategy, plan and content bank</span><b>Mai</b><span class="pc-count">10 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="personal" data-reveal><button type="button" class="plan-btn" data-gallery="plan-7" data-index="0" data-cursor="Open" aria-label="Open Mohamed Saeed · Domya, Content strategy proposal, 3 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-c15f519a73.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-d5acb9206a.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-6add694f02.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Content strategy proposal</span><b>Mohamed Saeed · Domya</b><span class="pc-count">3 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="product" data-reveal><button type="button" class="plan-btn" data-gallery="plan-8" data-index="0" data-cursor="Open" aria-label="Open Hamour&#x27;s Decor, Study and monthly plan, 3 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-e788981e3f.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-51dfdc4f20.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-72d94f55e4.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Study and monthly plan</span><b>Hamour&#x27;s Decor</b><span class="pc-count">3 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="product" data-reveal><button type="button" class="plan-btn" data-gallery="plan-9" data-index="0" data-cursor="Open" aria-label="Open Rouzita, Study and monthly plan, 3 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-13533ec3f2.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-6f436124a4.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-782828d0ac.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Study and monthly plan</span><b>Rouzita</b><span class="pc-count">3 pages <i aria-hidden="true">↗</i></span></span></button></li><li class="plan" data-group="health" data-reveal><button type="button" class="plan-btn" data-gallery="plan-10" data-index="0" data-cursor="Open" aria-label="Open Dr Ragda, Shooting plan, August 2026, 3 pages"><span class="pc-stack"><span class="pc-page" style="--k:0"><img src="images/x-0d331a1b30.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:1"><img src="images/x-0ed6a0aff9.jpg" alt="" loading="lazy" decoding="async"></span><span class="pc-page" style="--k:2"><img src="images/x-b2ded46aa8.jpg" alt="" loading="lazy" decoding="async"></span></span><span class="pc-info"><span class="pc-type">Shooting plan, August 2026</span><b>Dr Ragda</b><span class="pc-count">3 pages <i aria-hidden="true">↗</i></span></span></button></li></ul>
+  </div>
+</section>
+<section class="about-sec dark" id="about">
+  <div class="wrap">
+    <header class="sec-head"><span class="sec-num" aria-hidden="true">06</span><div class="sec-title"><p class="kicker" data-reveal>About &amp; services</p><h2 data-reveal>Hi, I&rsquo;m <em>Donia</em>.</h2></div><p class="sec-intro" data-reveal></p></header>
+    <div class="about-grid">
+      <figure class="about-photo" data-reveal><img src="images/hero-frame-2.jpg" alt="Donia Alaa on camera in the studio" loading="lazy" decoding="async"><span class="about-stamp">Cairo · Egypt</span></figure>
+      <div class="about-copy">
+        <p class="about-lead" data-reveal>I&rsquo;m a content creator and social media strategist, and the founder of <a href="https://lumexeda-studio.vercel.app/" target="_blank" rel="noopener">Lumexeda Studio &amp; Media</a>.</p>
+        <p data-reveal>I work on the whole journey of a post: studying the brand and its competitors, building the strategy and the monthly plan, writing the scripts and hooks, then shooting, editing and publishing. I grow pages organically, with content people actually want to watch, not with paid ads.</p>
+        <p data-reveal>I&rsquo;ve worked with product brands, clinics, real estate and founders who want a personal brand, and I&rsquo;m often on camera myself.</p>
+        <ul class="svc-list" data-svc><li class="svc" data-img="images/x-07c02a7b5f.jpg" data-reveal><span class="svc-no">01</span><b>Content strategy</b><span class="svc-txt">Positioning, pillars and a purpose per format.</span><span class="svc-arrow" aria-hidden="true">↗</span></li><li class="svc" data-img="images/x-917d9c28d4.jpg" data-reveal><span class="svc-no">02</span><b>Monthly content plans</b><span class="svc-txt">Dated calendars, format mix and campaigns.</span><span class="svc-arrow" aria-hidden="true">↗</span></li><li class="svc" data-img="images/x-05975ce2c3.jpg" data-reveal><span class="svc-no">03</span><b>Reels &amp; montage</b><span class="svc-txt">Hooks, scripts, editing and publishing.</span><span class="svc-arrow" aria-hidden="true">↗</span></li><li class="svc" data-img="images/x-3339d04979.jpg" data-reveal><span class="svc-no">04</span><b>Photography</b><span class="svc-txt">Studio, clinic and event coverage.</span><span class="svc-arrow" aria-hidden="true">↗</span></li><li class="svc" data-img="images/x-4cd16da622.jpg" data-reveal><span class="svc-no">05</span><b>Designs &amp; carousels</b><span class="svc-txt">Canva posts built from my own shoots.</span><span class="svc-arrow" aria-hidden="true">↗</span></li><li class="svc" data-img="images/x-becce1d46d.jpg" data-reveal><span class="svc-no">06</span><b>Scripts &amp; hooks</b><span class="svc-txt">Full Arabic scripts with CTAs and shot notes.</span><span class="svc-arrow" aria-hidden="true">↗</span></li></ul>
+      </div>
+    </div>
+    <div class="own-wrap">
+      <p class="kicker" data-reveal>On camera, too</p>
+      <ul class="own-grid"><li class="own" data-reveal><button type="button" class="own-btn" data-gallery="own" data-index="0" data-cursor="Play" aria-label="Play: 30-day marketing challenge"><img src="images/poster-own-30-day-challenge.jpg" alt="" loading="lazy" decoding="async"><span class="reel-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span><span class="own-cap">30-day marketing challenge</span></button></li><li class="own" data-reveal><button type="button" class="own-btn" data-gallery="own" data-index="1" data-cursor="Play" aria-label="Play: Marketing, straight to camera"><img src="images/poster-own-studio-mic.jpg" alt="" loading="lazy" decoding="async"><span class="reel-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span><span class="own-cap">Marketing, straight to camera</span></button></li><li class="own" data-reveal><button type="button" class="own-btn" data-gallery="own" data-index="2" data-cursor="Play" aria-label="Play: Talking to camera in the car"><img src="images/poster-own-car-talk.jpg" alt="" loading="lazy" decoding="async"><span class="reel-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span><span class="own-cap">Talking to camera in the car</span></button></li><li class="own" data-reveal><button type="button" class="own-btn" data-gallery="own" data-index="3" data-cursor="Play" aria-label="Play: On location with the Osmo Pocket"><img src="images/poster-own-osmo-clinic.jpg" alt="" loading="lazy" decoding="async"><span class="reel-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span><span class="own-cap">On location with the Osmo Pocket</span></button></li></ul>
+    </div>
+  </div>
+  <div class="svc-float" aria-hidden="true"><img alt=""></div>
+</section>
+<section class="contact-sec" id="contact">
+  <div class="contact-mq" aria-hidden="true"><div class="mq-track"><div class="mq-row"><span>Let&rsquo;s work together</span><i>✦</i><span>Let&rsquo;s work together</span><i>✦</i><span>Let&rsquo;s work together</span><i>✦</i></div><div class="mq-row"><span>Let&rsquo;s work together</span><i>✦</i><span>Let&rsquo;s work together</span><i>✦</i><span>Let&rsquo;s work together</span><i>✦</i></div></div></div>
+  <div class="wrap contact-inner">
+    <h2 data-reveal>Got a brand people should <em>stop</em> for?</h2>
+    <p data-reveal>Tell me about your brand and what you want your page to do. I&rsquo;ll come back with ideas.</p>
+    <div class="contact-actions" data-reveal>
+      <a class="btn btn-lime btn-big" href="https://wa.me/201140859638" target="_blank" rel="noopener" data-magnetic>Message me on WhatsApp <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-line" href="https://www.instagram.com/donia_alaa203/" target="_blank" rel="noopener">Instagram @donia_alaa203 <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-line" href="https://lumexeda-studio.vercel.app/" target="_blank" rel="noopener">Lumexeda Studio &amp; Media <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <footer class="foot wrap"><span class="logo">Donia<span>.</span></span><span>Content Creator · Social Media Strategist · Founder of Lumexeda Studio &amp; Media</span><a href="#top">Back to top ↑</a></footer>
 </section>
 </main>
 
 <div class="viewer" data-viewer hidden>
   <div class="viewer-bg" data-close></div>
-  <figure class="viewer-box" role="dialog" aria-modal="true" aria-label="Reel viewer">
+  <figure class="viewer-box" role="dialog" aria-modal="true" aria-label="Media viewer">
     <div class="viewer-media"></div>
-    <figcaption class="viewer-cap"><span class="reel-cat"></span><b></b></figcaption>
+    <figcaption class="viewer-cap"><span class="reel-cat"></span><b></b><span class="viewer-count"></span></figcaption>
     <button type="button" class="viewer-x" data-close aria-label="Close">✕</button>
+    <button type="button" class="viewer-nav viewer-prev" data-prev aria-label="Previous">←</button>
+    <button type="button" class="viewer-nav viewer-next" data-next aria-label="Next">→</button>
   </figure>
 </div>
+<div class="progress" aria-hidden="true"><span data-progress></span></div>
+<script>window.GALLERIES={"studio": [{"src": "images/studio-brick-wall-desk.jpg", "cap": "Brick Wall Desk", "sub": "Founder talks and office reels"}, {"src": "images/studio-curtain-office.jpg", "cap": "Curtain Office", "sub": "Desk interviews in soft daylight"}, {"src": "images/studio-conversation-set.jpg", "cap": "Conversation Set", "sub": "Two-person podcasts and interviews"}, {"src": "images/studio-armchair-sunflowers.jpg", "cap": "Armchair & Sunflowers", "sub": "Warm, personal storytelling"}, {"src": "images/studio-lamp-desk.jpg", "cap": "Lamp Desk", "sub": "Evening-light talking heads"}, {"src": "images/studio-lounge-corner.jpg", "cap": "Lounge Corner", "sub": "Relaxed sit-down content"}, {"src": "images/studio-wood-slat-office.jpg", "cap": "Wood-Slat Office", "sub": "Executive portraits and explainers"}, {"src": "images/studio-brown-armchair.jpg", "cap": "Brown Armchair", "sub": "Single-guest interviews"}, {"src": "images/studio-sofa-set.jpg", "cap": "The Sofa Set", "sub": "Group chats and lifestyle scenes"}, {"src": "images/studio-wood-slat-corner.jpg", "cap": "Wood-Slat Corner", "sub": "Portraits and product close-ups"}], "own": [{"video": "videos/own-30-day-challenge.mp4", "poster": "images/poster-own-30-day-challenge.jpg", "cap": "30-day marketing challenge", "sub": "Donia Alaa"}, {"video": "videos/own-studio-mic.mp4", "poster": "images/poster-own-studio-mic.jpg", "cap": "Marketing, straight to camera", "sub": "Donia Alaa"}, {"video": "videos/own-car-talk.mp4", "poster": "images/poster-own-car-talk.jpg", "cap": "Talking to camera in the car", "sub": "Donia Alaa"}, {"video": "videos/own-osmo-clinic.mp4", "poster": "images/poster-own-osmo-clinic.jpg", "cap": "On location with the Osmo Pocket", "sub": "Donia Alaa"}], "bts-nubet": [{"src": "images/photo-nubet-shoot.jpg", "cap": "NUBET candles on the fur table before the shoot", "sub": "NUBET"}, {"video": "videos/nubet-set.mp4", "poster": "images/poster-nubet-set.jpg", "cap": "Candle product film from the NUBET set", "sub": "NUBET"}, {"src": "images/nubet-set-1.jpg", "cap": "NUBET candles on the fur rug, wide", "sub": "NUBET"}, {"src": "images/photo-nubet-detail.jpg", "cap": "Candle detail from the NUBET set", "sub": "NUBET"}, {"src": "images/nubet-set-2.jpg", "cap": "NUBET candles on the fur rug, closer", "sub": "NUBET"}], "bts-halawa": [{"src": "images/photo-halawa-1.jpg", "cap": "Filming the florist behind the flower shop counter", "sub": "Halawa Flowers"}, {"src": "images/photo-halawa-2.jpg", "cap": "Camera on the florist building a bouquet", "sub": "Halawa Flowers"}, {"src": "images/x-0a2937962d.jpg", "cap": "Flower corner with license-plate wall during the shoot", "sub": "Halawa Flowers"}, {"src": "images/photo-halawa-3.jpg", "cap": "Florist handing over a finished bouquet", "sub": "Halawa Flowers"}], "bts-clinics": [{"src": "images/photo-menna-clinic.jpg", "cap": "Filming Dr Menna in her clinic, softbox and camera in position", "sub": "Clinics & offices"}, {"src": "images/photo-bts-clinic-camera.jpg", "cap": "Filming a clinic session, monitor in frame", "sub": "Clinics & offices"}, {"src": "images/photo-bts-office-wide.jpg", "cap": "Filming an office interview at a client's desk", "sub": "Clinics & offices"}], "bts-studio": [{"src": "images/x-a4eefe2c82.jpg", "cap": "Donia shooting a client session on the Sony camera", "sub": "Studio sessions"}, {"src": "images/x-30822adaaf.jpg", "cap": "Camera monitor framing a founder portrait on the white cyclorama", "sub": "Studio sessions"}, {"src": "images/x-547536c15e.jpg", "cap": "White-cyclorama studio portrait, pinstripe suit", "sub": "Studio sessions"}, {"src": "images/x-2209d57851.jpg", "cap": "Adjusting the camera during a studio session", "sub": "Studio sessions"}, {"src": "images/x-86fa845e33.jpg", "cap": "Founder studio portrait, beige suit", "sub": "Studio sessions"}, {"src": "images/x-8fa676f7a5.jpg", "cap": "Donia framing a seated portrait session", "sub": "Studio sessions"}, {"src": "images/x-77edb8f7aa.jpg", "cap": "Silhouette portrait against blue light in the studio", "sub": "Studio sessions"}, {"src": "images/photo-studio-cyclorama-wide.jpg", "cap": "The white cyclorama with lights on both sides", "sub": "Studio sessions"}], "case-nubet": [{"video": "videos/nubet-reel-a.mp4", "poster": "images/nubet-reel-a.jpg", "cap": "NUBET reel, clay candle held in hand", "sub": "NUBET"}, {"video": "videos/nubet-reel-b.mp4", "poster": "images/nubet-reel-b.jpg", "cap": "NUBET reel, candle and gift box on a table", "sub": "NUBET"}, {"video": "videos/nubet-reel-c.mp4", "poster": "images/nubet-reel-c.jpg", "cap": "NUBET reel, lit candle beside a book", "sub": "NUBET"}, {"video": "videos/nubet-reel-d.mp4", "poster": "images/nubet-reel-d.jpg", "cap": "NUBET reel, unboxing the candle from its kraft box", "sub": "NUBET"}, {"src": "images/nubet-post-1.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-2.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-3.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-4.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-5.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-6.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-7.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-8.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-9.jpg", "cap": "NUBET feed design", "sub": "NUBET"}, {"src": "images/nubet-post-10.jpg", "cap": "NUBET feed design", "sub": "NUBET"}], "case-halawa": [{"video": "videos/halawa-reel-a.mp4", "poster": "images/halawa-reel-a.jpg", "cap": "Halawa reel, a large red and pink bouquet in hand", "sub": "Halawa Flowers"}, {"video": "videos/halawa-reel-b.mp4", "poster": "images/halawa-reel-b.jpg", "cap": "Halawa reel, pink roses and a teddy bear on the car seat", "sub": "Halawa Flowers"}, {"video": "videos/halawa-reel-c.mp4", "poster": "images/halawa-reel-c.jpg", "cap": "Halawa reel, a single pink flower handed over", "sub": "Halawa Flowers"}, {"video": "videos/halawa-reel-d.mp4", "poster": "images/halawa-reel-d.jpg", "cap": "Halawa reel, a bouquet on the table by the shop window", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-1.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-2.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-3.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-4.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-5.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-6.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-7.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-8.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-9.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}, {"src": "images/halawa-design-10.jpg", "cap": "Halawa Flowers feed design", "sub": "Halawa Flowers"}], "case-farrag": [{"src": "images/farag-post-1.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-2.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-3.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-4.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-5.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-6.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-7.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-8.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-9.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-post-10.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-carousel-1.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-carousel-2.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-carousel-3.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}, {"src": "images/farag-carousel-4.jpg", "cap": "Ahmed Farrag post design", "sub": "Ahmed Farrag · InOut Studio"}], "case-menna": [{"src": "images/x-bf0646b06f.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-2b470f170f.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-4cd16da622.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-596154d157.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-5b02c42f4d.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-b19c0fe0fc.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-a108b7964e.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}, {"src": "images/x-e7b2d2eb3d.jpg", "cap": "Dr Menna design", "sub": "Dr Menna Abdelhafez"}], "plan-0": [{"src": "images/x-85ffb2e170.jpg", "cap": "Halawa competitor comparison", "sub": "Halawa Flowers · Strategy proposal"}, {"src": "images/x-c838f02ba8.jpg", "cap": "People-first gifting stories and flower-craft concepts", "sub": "Halawa Flowers · Strategy proposal"}, {"src": "images/x-832f019a3b.jpg", "cap": "December 2026-February 2027 phased roadmap", "sub": "Halawa Flowers · Strategy proposal"}, {"src": "images/x-3dfa35d141.jpg", "cap": "Production-day shot list", "sub": "Halawa Flowers · Strategy proposal"}], "plan-1": [{"src": "images/x-cd1489887a.jpg", "cap": "NARMEN × Lumexeda brand growth and digital transformation proposal cover", "sub": "NARMEN × Lumexeda · Brand growth proposal"}, {"src": "images/x-bd4b1a8af0.jpg", "cap": "Competitive matrix across four womenswear accounts", "sub": "NARMEN × Lumexeda · Brand growth proposal"}, {"src": "images/x-b2290757af.jpg", "cap": "Five content pillars in one Narmen voice", "sub": "NARMEN × Lumexeda · Brand growth proposal"}, {"src": "images/x-46d5c62464.jpg", "cap": "Three creative campaign concepts", "sub": "NARMEN × Lumexeda · Brand growth proposal"}], "plan-2": [{"src": "images/x-c5edd2cf2b.jpg", "cap": "DONY Beauty House proposal cover, one brand built to earn trust and bookings", "sub": "DONY Beauty House · Strategic proposal"}, {"src": "images/x-5e50224e40.jpg", "cap": "Audit of the identity and first impression across the three branches", "sub": "DONY Beauty House · Strategic proposal"}, {"src": "images/x-cb58900f15.jpg", "cap": "Creative direction concepts for the unified brand", "sub": "DONY Beauty House · Strategic proposal"}, {"src": "images/x-8f0a454c4b.jpg", "cap": "Four-phase roadmap and measurement plan", "sub": "DONY Beauty House · Strategic proposal"}], "plan-3": [{"src": "images/x-18ac2b0e98.jpg", "cap": "Proposal cover for Dr Aya Saied Elnahas dental practice", "sub": "Dr Aya Saied Elnahas · Strategic proposal"}, {"src": "images/x-72a08f442b.jpg", "cap": "Four content pillars chosen from the clinic account", "sub": "Dr Aya Saied Elnahas · Strategic proposal"}, {"src": "images/x-2875b50d72.jpg", "cap": "Tailored Reel concepts for the practice", "sub": "Dr Aya Saied Elnahas · Strategic proposal"}, {"src": "images/x-53696130b5.jpg", "cap": "Proposed first 90 days in three phases", "sub": "Dr Aya Saied Elnahas · Strategic proposal"}], "plan-4": [{"src": "images/x-ad78cad891.jpg", "cap": "Lucin proposed market positioning from competitor research", "sub": "Lucin Clinic · Strategy and monthly plan"}, {"src": "images/x-4c05b13340.jpg", "cap": "Lucin eight content pillars", "sub": "Lucin Clinic · Strategy and monthly plan"}, {"src": "images/x-2271085fbf.jpg", "cap": "Lucin proposed 30-day content plan", "sub": "Lucin Clinic · Strategy and monthly plan"}, {"src": "images/x-912499bfea.jpg", "cap": "Lucin sample week with ideas, hooks and CTAs", "sub": "Lucin Clinic · Strategy and monthly plan"}], "plan-5": [{"src": "images/x-e8f7bbfada.jpg", "cap": "Lumexeda September 2026 content plan cover for Dr Menna", "sub": "Dr Menna Abdelhafez · Monthly content plans"}, {"src": "images/x-f3db052c79.jpg", "cap": "September 2026 first Reel with idea and caption", "sub": "Dr Menna Abdelhafez · Monthly content plans"}, {"src": "images/x-90210aa216.jpg", "cap": "September 2026 prepared Reel concept and caption", "sub": "Dr Menna Abdelhafez · Monthly content plans"}, {"src": "images/x-e6a0911ed4.jpg", "cap": "October 2026 Reel script, CTA, cover and caption", "sub": "Dr Menna Abdelhafez · Monthly content plans"}], "plan-6": [{"src": "images/x-507dd66cbf.jpg", "cap": "Mai strategy, positioning from portfolio to design authority", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-07c02a7b5f.jpg", "cap": "Mai content pillars linking projects, process, education and conversion", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-f84f833e4c.jpg", "cap": "Mai proposed Month 1 foundation, Month 2 authority and Month 3 conversion roadmap", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-68a7fdce44.jpg", "cap": "September campaign concept and planned format mix", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-917d9c28d4.jpg", "cap": "September 2026 calendar with dated feed posts and Stories", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-56d13415f8.jpg", "cap": "Open-kitchen opinion Reel, Arabic script, hook, CTA and shooting breakdown", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-8e0445ad1d.jpg", "cap": "Month 01 feed-grid reference from the 24-piece content bank", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-8ac4efcaee.jpg", "cap": "Month 01 interior-designer Reel with content idea, hook, CTA and shoot direction", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-f0d9bf1fd6.jpg", "cap": "Month 02 feed-grid reference", "sub": "Mai · Strategy, plan and content bank"}, {"src": "images/x-b1ee3c1803.jpg", "cap": "Month 02 Reel about why a home feels expensive, with hook and shoot direction", "sub": "Mai · Strategy, plan and content bank"}], "plan-7": [{"src": "images/x-c15f519a73.jpg", "cap": "Strategic direction connecting founder and agency", "sub": "Mohamed Saeed · Domya · Content strategy proposal"}, {"src": "images/x-d5acb9206a.jpg", "cap": "Behind the Brief series with four episode ideas and hooks", "sub": "Mohamed Saeed · Domya · Content strategy proposal"}, {"src": "images/x-6add694f02.jpg", "cap": "Four-week calendar with three Reels and one carousel per week", "sub": "Mohamed Saeed · Domya · Content strategy proposal"}], "plan-8": [{"src": "images/x-e788981e3f.jpg", "cap": "Competitor comparison for interiors brands", "sub": "Hamour's Decor · Study and monthly plan"}, {"src": "images/x-51dfdc4f20.jpg", "cap": "Reel, carousel, Story and post ideas", "sub": "Hamour's Decor · Study and monthly plan"}, {"src": "images/x-72d94f55e4.jpg", "cap": "Four-week proposed format schedule", "sub": "Hamour's Decor · Study and monthly plan"}], "plan-9": [{"src": "images/x-13533ec3f2.jpg", "cap": "Accessories competitor-study comparison", "sub": "Rouzita · Study and monthly plan"}, {"src": "images/x-6f436124a4.jpg", "cap": "Styling, gifting, care and product content ideas", "sub": "Rouzita · Study and monthly plan"}, {"src": "images/x-782828d0ac.jpg", "cap": "Proposed four-week format schedule", "sub": "Rouzita · Study and monthly plan"}], "plan-10": [{"src": "images/x-0d331a1b30.jpg", "cap": "Creative Reel concept and visual hook", "sub": "Dr Ragda · Shooting plan, August 2026"}, {"src": "images/x-0ed6a0aff9.jpg", "cap": "Opening-shot camera and action breakdown", "sub": "Dr Ragda · Shooting plan, August 2026"}, {"src": "images/x-b2ded46aa8.jpg", "cap": "Doctor-explanation shot breakdown", "sub": "Dr Ragda · Shooting plan, August 2026"}]};</script>
 <script>(function(){
   var d=document, root=d.documentElement, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -430,19 +772,103 @@ em{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
     });
   }
 
-  /* viewer */
-  var viewer=d.querySelector('[data-viewer]'), media=viewer.querySelector('.viewer-media'), lastFocus=null;
-  function open(b){
-    lastFocus=b; media.innerHTML='';
-    if(b.dataset.reel){var v=d.createElement('video');v.src=b.dataset.reel;v.poster=b.dataset.poster;v.controls=true;v.autoplay=true;v.playsInline=true;v.loop=true;media.appendChild(v)}
-    else{var im=d.createElement('img');im.src=b.dataset.cover;im.alt=b.dataset.title;media.appendChild(im)}
-    viewer.querySelector('.reel-cat').textContent=b.dataset.cat; viewer.querySelector('b').textContent=b.dataset.title;
-    viewer.hidden=false; d.body.style.overflow='hidden'; viewer.querySelector('.viewer-x').focus();
+  /* ---------- viewer (reels + galleries) ---------- */
+  var viewer=d.querySelector('[data-viewer]'), media=viewer.querySelector('.viewer-media'), box=viewer.querySelector('.viewer-box'),
+      prevB=viewer.querySelector('[data-prev]'), nextB=viewer.querySelector('[data-next]'), countEl=viewer.querySelector('.viewer-count'),
+      list=[], idx=0, lastFocus=null, G=window.GALLERIES||{};
+  function show(i){
+    idx=(i+list.length)%list.length; var it=list[idx]; media.innerHTML='';
+    var tall=!!it.video || it.tall;
+    box.classList.toggle('is-wide',!tall);
+    if(it.video){var v=d.createElement('video');v.src=it.video;if(it.poster)v.poster=it.poster;v.controls=true;v.autoplay=true;v.playsInline=true;v.loop=true;media.appendChild(v)}
+    else{var im=d.createElement('img');im.src=it.src;im.alt=it.cap||'';media.appendChild(im)}
+    viewer.querySelector('.reel-cat').textContent=it.sub||''; viewer.querySelector('b').textContent=it.cap||'';
+    var many=list.length>1; prevB.hidden=nextB.hidden=!many; countEl.textContent=many?(idx+1)+' / '+list.length:'';
+  }
+  function open(l,i,from){
+    list=l; lastFocus=from; show(i); viewer.hidden=false; d.body.style.overflow='hidden'; viewer.querySelector('.viewer-x').focus();
   }
   function close(){viewer.hidden=true;media.innerHTML='';d.body.style.overflow='';if(lastFocus)lastFocus.focus()}
-  grid.addEventListener('click',function(e){var b=e.target.closest('.reel-btn');if(b)open(b)});
+  grid.addEventListener('click',function(e){
+    var b=e.target.closest('.reel-btn'); if(!b) return;
+    var btns=[].slice.call(grid.querySelectorAll('.reel:not(.is-out) .reel-btn'));
+    var l=btns.map(function(x){return x.dataset.reel?{video:x.dataset.reel,poster:x.dataset.poster,cap:x.dataset.title,sub:x.dataset.cat}:{src:x.dataset.cover,cap:x.dataset.title,sub:x.dataset.cat,tall:true}});
+    open(l,btns.indexOf(b),b);
+  });
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('[data-gallery]'); if(!b) return;
+    var l=G[b.getAttribute('data-gallery')]; if(l&&l.length){e.preventDefault();open(l,+b.getAttribute('data-index')||0,b)}
+  });
+  prevB.addEventListener('click',function(){show(idx-1)}); nextB.addEventListener('click',function(){show(idx+1)});
   viewer.addEventListener('click',function(e){if(e.target.closest('[data-close]'))close()});
-  addEventListener('keydown',function(e){if(e.key==='Escape'&&!viewer.hidden)close()});
+  addEventListener('keydown',function(e){if(viewer.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight'&&list.length>1)show(idx+1);if(e.key==='ArrowLeft'&&list.length>1)show(idx-1)});
+  var tx=0; viewer.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  viewer.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50&&list.length>1)show(idx+(dx<0?1:-1))},{passive:true});
+
+  /* ---------- scroll progress ---------- */
+  var bar=d.querySelector('[data-progress]');
+  function prog(){var h=root.scrollHeight-innerHeight;bar.style.setProperty('--p',h>0?scrollY/h:0)}
+  addEventListener('scroll',prog,{passive:true}); prog();
+
+  /* ---------- studio: vertical scroll moves the sets sideways ---------- */
+  var pin=d.querySelector('[data-hscroll]'), track=d.querySelector('[data-track]'), hbar=d.querySelector('[data-hbar]'), wrapT=d.querySelector('.studio-track-wrap');
+  function hsize(){
+    if(innerWidth<=900||reduce){pin.style.height='';track.style.transform='';return}
+    var dist=track.scrollWidth-innerWidth; pin.style.height=(dist+innerHeight)+'px'; hmove();
+  }
+  function hmove(){
+    if(innerWidth<=900||reduce){var m=wrapT.scrollWidth-wrapT.clientWidth;hbar.style.setProperty('--h',m>0?wrapT.scrollLeft/m:0);return}
+    var top=pin.getBoundingClientRect().top, dist=track.scrollWidth-innerWidth, p=Math.min(1,Math.max(0,-top/dist));
+    track.style.transform='translate3d('+(-p*dist)+'px,0,0)'; hbar.style.setProperty('--h',p);
+  }
+  addEventListener('scroll',hmove,{passive:true}); wrapT.addEventListener('scroll',hmove,{passive:true});
+  addEventListener('resize',hsize); addEventListener('load',hsize); hsize();
+
+  /* ---------- tabs (behind the scenes + case studies) ---------- */
+  d.querySelectorAll('[data-tabs]').forEach(function(tl){
+    var tabs=[].slice.call(tl.querySelectorAll('[role=tab]')), panels=tl.nextElementSibling;
+    function sel(t,focus){
+      tabs.forEach(function(o){var on=o===t;o.classList.toggle('is-on',on);o.setAttribute('aria-selected',on);o.tabIndex=on?0:-1;
+        var p=d.getElementById(o.getAttribute('aria-controls')); p.hidden=!on; p.classList.toggle('is-on',false)});
+      var p=d.getElementById(t.getAttribute('aria-controls')), bn=p.querySelector('.bento'); if(bn)bn.classList.remove('in'); void p.offsetWidth; p.classList.add('is-on'); if(bn)requestAnimationFrame(function(){bn.classList.add('in')}); lazyVids(p);
+      if(focus)t.focus();
+    }
+    tabs.forEach(function(t,i){t.tabIndex=i?-1:0;t.addEventListener('click',function(){sel(t)});
+      t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){e.preventDefault();sel(tabs[(i+k+tabs.length)%tabs.length],true)}})});
+  });
+
+  /* lazy-load mockup videos when visible */
+  function lazyVids(scope){scope.querySelectorAll('video[data-lazy-src]').forEach(function(v){if(!v.src){v.src=v.getAttribute('data-lazy-src');var pr=v.play();if(pr)pr.catch(function(){})}})}
+  var vio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){lazyVids(e.target);vio.unobserve(e.target)}})},{rootMargin:'200px'});
+  d.querySelectorAll('.case.is-on').forEach(function(c){vio.observe(c)});
+
+  var bio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');bio.unobserve(e.target)}})},{threshold:.15});
+  d.querySelectorAll('.tab-panel.is-on .bento').forEach(function(b){bio.observe(b)});
+
+  /* ---------- plans filter ---------- */
+  var plans=[].slice.call(d.querySelectorAll('[data-plans] .plan'));
+  d.querySelectorAll('[data-pfilter]').forEach(function(c){
+    c.addEventListener('click',function(){
+      var f=c.getAttribute('data-pfilter');
+      d.querySelectorAll('[data-pfilter]').forEach(function(o){var on=o===c;o.classList.toggle('is-on',on);o.setAttribute('aria-pressed',on)});
+      var k=0; plans.forEach(function(el){var out=!(f==='all'||el.getAttribute('data-group')===f);el.classList.toggle('is-out',out);
+        if(!out){el.classList.remove('in');el.style.setProperty('--d',(k++*60)+'ms');void el.offsetWidth;el.classList.add('in')}});
+    });
+  });
+
+  /* ---------- services: image follows the cursor ---------- */
+  var fl=d.querySelector('.svc-float');
+  if(fl && fine && !reduce){
+    var fimg=fl.querySelector('img');
+    d.querySelectorAll('.svc').forEach(function(s){
+      s.addEventListener('mouseenter',function(){fimg.src=s.getAttribute('data-img');fl.classList.add('on')});
+      s.addEventListener('mouseleave',function(){fl.classList.remove('on')});
+      s.addEventListener('mousemove',function(e){fl.style.setProperty('--fx',e.clientX+'px');fl.style.setProperty('--fy',e.clientY+'px')});
+    });
+  }
+
+  /* contact marquee */
+  var cm=d.querySelector('.contact-mq .mq-track'); if(cm) cm.style.setProperty('--mq-dur','24s');
 })();
 </script>
 </body>
